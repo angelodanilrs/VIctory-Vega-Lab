@@ -6,7 +6,7 @@ This edition modifies the upstream VIctory source. Angelo's Vega-specific change
 
 ## Upstream source
 
-This edition is based on the open-source VIctory source tree at commit `fecc7a3`. The selected branch history identifies RAZDA4A XEN as the upstream commit author. Original upstream authorship and source copyright remain with their respective authors; this project does not claim to have created the original runtime.
+This edition is based on the open-source VIctory source tree. The selected upstream history identifies RAZDA4A XEN as the source author. Original authorship and source copyright remain with their respective authors; this project does not claim to have created the original runtime.
 
 Angelo is credited for the Vega-specific modifications, experimental compatibility backend, testing, and maintenance of this edition.
 
