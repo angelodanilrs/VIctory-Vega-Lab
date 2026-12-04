@@ -9,7 +9,7 @@ This is an experimental graphics compatibility project validated only for explic
 - Windows x64 runtime executable and `RUN.cmd` launcher.
 - Read-only D3D12 diagnostics.
 - Source-authored reference fixture options, public corresponding source, configuration example, documentation, GPL license, and third-party notices.
-- Unmodified Visual C++ runtime DLL required by the executable, copied app-locally from the licensed Visual Studio redist directory.
+- External prerequisite: Microsoft Visual C++ Redistributable x64. It is not bundled; install it from https://aka.ms/vc14/vc_redist.x64.exe.
 
 ## Known limits
 

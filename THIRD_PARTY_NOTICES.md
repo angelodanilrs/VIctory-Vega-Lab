@@ -15,9 +15,9 @@ Cargo registry dependencies are not vendored in the ZIP. `Cargo.lock` pins packa
 - AMD texture-layout implementation: MIT notice retained in the relevant source file.
 - AMD FidelityFX SDK license text is retained under `third_party/`. No SDK binary/package is included. That license's binary-only redistribution terms are not permission to redistribute SDK source or binaries.
 
-## Portable package runtime dependency
+## External Microsoft Visual C++ runtime prerequisite
 
-- `bin/vcruntime140.dll` is the unmodified x64 Microsoft Visual C++ runtime DLL, file version `14.44.35211.0`, copied from the Visual Studio 2022 Community redist directory. Microsoft lists files under the Visual Studio `VC\Redist` tree as distributable in unmodified form, subject to the Visual Studio license terms and a validly licensed Visual Studio installation. Redistribution of this DLL by a future publisher remains subject to those terms. See Microsoft's [Visual C++ file redistribution guidance](https://learn.microsoft.com/cpp/windows/redistributing-visual-cpp-files) and [Visual Studio 2022 distributable code list](https://learn.microsoft.com/visualstudio/releases/2022/redistribution).
+- The portable ZIP does not bundle `vcruntime140.dll` or other Visual C++ runtime binaries. Users must install the Microsoft Visual C++ Redistributable x64 from Microsoft's [official download](https://aka.ms/vc14/vc_redist.x64.exe). Microsoft limits redistribution of Visual C++ runtime binaries to licensed Visual Studio users and makes it subject to the applicable license terms; this project avoids redistributing those binaries. See Microsoft's [Visual C++ file redistribution guidance](https://learn.microsoft.com/cpp/windows/redistributing-visual-cpp-files).
 - The DirectX Shader Compiler runtime is not bundled. Its release-package terms are separate; the optional experimental path documents installation of the Windows SDK prerequisite instead.
 
 ## Rust package dependencies

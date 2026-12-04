@@ -2,18 +2,19 @@
 
 ## Run the portable Windows package
 
-1. Download the prepared Windows x64 ZIP after publication is approved.
-2. Optionally compare its SHA-256 with the published `SHA256SUMS.txt`:
+1. Install the Microsoft Visual C++ Redistributable x64 from Microsoft's [official download](https://aka.ms/vc14/vc_redist.x64.exe). The package does not bundle the Visual C++ runtime DLLs.
+2. Download the Windows x64 ZIP after publication is approved.
+3. Optionally compare its SHA-256 with the published `SHA256SUMS.txt`:
 
    ```powershell
    Get-FileHash .\VIctory-Vega-Lab-v0.1.0-experimental-win-x64.zip -Algorithm SHA256
    ```
 
-3. Extract the archive to a folder you can write to.
-4. Double-click `RUN.cmd`.
-5. Review the detected hardware and choose an available menu option.
+4. Extract the archive to a folder you can write to.
+5. Double-click `RUN.cmd`. If the runtime is missing, the launcher prints the official Microsoft download URL.
+6. Review the detected hardware and choose an available menu option.
 
-The normal runtime does not need Rust, Cargo, or Visual Studio. The optional experimental Vega fallback requires the DXC runtime from an installed Windows SDK. See [docs/BUILD_AND_RUN.md](docs/BUILD_AND_RUN.md).
+The normal runtime does not need Rust, Cargo, or the Visual Studio IDE; the Visual C++ Redistributable is still required. The optional experimental Vega fallback requires the DXC runtime from an installed Windows SDK. See [docs/BUILD_AND_RUN.md](docs/BUILD_AND_RUN.md).
 
 The prepared local archive has not been published. The public repository page will provide the download link only after owner approval.
 

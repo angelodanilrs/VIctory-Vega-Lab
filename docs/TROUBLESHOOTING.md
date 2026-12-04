@@ -4,6 +4,10 @@
 
 The portable ZIP contains `bin\victory.exe`. If building from source, follow [Build and run](BUILD_AND_RUN.md) and confirm `CARGO_TARGET_DIR` points to the build output.
 
+## The launcher says `vcruntime140.dll` is missing
+
+Install the Microsoft Visual C++ Redistributable x64 from the [official Microsoft download](https://aka.ms/vc14/vc_redist.x64.exe), then run `RUN.cmd` again. The package intentionally does not bundle Microsoft runtime DLLs.
+
 ## Hardware detection fails or lists an unexpected adapter
 
 Use menu option **D3D12 capability diagnostics**. It reports adapter identity and distinguishes unsupported features from query failures. This tool does not change drivers or settings. The Vega test requires physical adapter `1002:1638` and fails if WARP is selected instead.

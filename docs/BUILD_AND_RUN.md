@@ -2,11 +2,11 @@
 
 ## Portable runtime
 
-The Windows x64 package contains `bin\victory.exe`, the launcher, configuration example, documentation, notices, and corresponding public source. Running the packaged executable does not require Rust, Cargo, or Visual Studio. The package includes the unmodified MSVC runtime DLL required by the executable.
+The Windows x64 package contains `bin\victory.exe`, the launcher, configuration example, documentation, notices, and corresponding public source. It does not bundle the Microsoft Visual C++ runtime. Install the Microsoft Visual C++ Redistributable x64 from the [official Microsoft download](https://aka.ms/vc14/vc_redist.x64.exe) before running the package. `RUN.cmd` reports this prerequisite if `vcruntime140.dll` is unavailable. Running the packaged executable does not require Rust, Cargo, or the Visual Studio IDE.
 
 Windows 11 x64 is the only end-user operating system exercised for this package. Direct3D 12 and DXGI are provided by Windows. The experimental Compute-to-Draw path uses DXC dynamically. DXC is not bundled: its official release terms impose separate redistribution conditions, so install the Windows SDK from Microsoft's official [Windows SDK download page](https://developer.microsoft.com/windows/downloads/windows-sdk/) if the exact registered experimental path requires shader compilation. The runtime searches the installed x64 Windows SDK for `dxcompiler.dll`; WARP is never substituted for physical Vega.
 
-The official [DXC release page](https://github.com/microsoft/DirectXShaderCompiler/releases) and [Visual Studio 2022 redistribution list](https://learn.microsoft.com/en-us/visualstudio/releases/2022/redistribution) document their separate licensing and redistribution terms. This package distributes the MSVC runtime DLL unmodified from the licensed Visual Studio redist directory. It does not contain DXC DLLs, the Windows SDK, or proprietary data.
+The official [DXC release page](https://github.com/microsoft/DirectXShaderCompiler/releases) documents its separate licensing and redistribution terms. The package does not contain DXC DLLs, the Windows SDK, or proprietary data. The Microsoft Visual C++ Redistributable is installed separately using the official Microsoft download above.
 
 ## Build from source
 

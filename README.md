@@ -69,9 +69,9 @@ This is the tested machine, not a minimum requirement or a guarantee for other h
 
 ### Portable package
 
-The prepared package contains `bin\victory.exe`, the launcher, configuration example, documentation, notices, and corresponding public source. Once publication is approved, download the `v0.1.0-experimental` Windows x64 ZIP from the repository Releases page, verify its SHA-256 using the command in [QUICK_START.md](QUICK_START.md), extract it, and double-click `RUN.cmd`.
+The prepared package contains `bin\victory.exe`, the launcher, configuration example, documentation, notices, and corresponding public source. It does not bundle Microsoft Visual C++ runtime DLLs. Before running it, install the Microsoft Visual C++ Redistributable x64 from the [official Microsoft download](https://aka.ms/vc14/vc_redist.x64.exe). `RUN.cmd` checks for the required runtime and displays this link if it is missing. Once publication is approved, download the `v0.1.0-experimental` Windows x64 ZIP from the repository Releases page, verify its SHA-256 using the command in [QUICK_START.md](QUICK_START.md), extract it, and double-click `RUN.cmd`.
 
-The portable executable does not require Rust, Cargo, or Visual Studio. The optional experimental Compute-to-Draw path needs the DXC runtime from an installed Windows SDK; the restricted DXC binaries are not bundled. See [Build and run](docs/BUILD_AND_RUN.md).
+The portable executable does not require Rust, Cargo, or the Visual Studio IDE. The Visual C++ Redistributable is a separate prerequisite. The optional experimental Compute-to-Draw path needs the DXC runtime from an installed Windows SDK; the restricted DXC binaries are not bundled. See [Build and run](docs/BUILD_AND_RUN.md).
 
 ### Launcher menu
 
