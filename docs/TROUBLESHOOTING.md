@@ -23,7 +23,3 @@ The launcher uses `RemoteSigned` for its process. If Windows marks a downloaded 
 ## Repository fixture tests do not start
 
 Fixture tests compile source and need Cargo plus the MSVC C++ build tools. Check that the pinned MSVC toolchain is installed and the locked dependencies are cached. The launcher reports a missing Cargo installation and does not try to install tools automatically. Runtime menu diagnostics do not need Cargo.
-
-## Storage is low
-
-The Cargo target folder contains regenerable build outputs; the Cargo registry and Rust toolchains are separate. Do not remove worktrees or target data while a build/test is active. The current [cleanup plan](../CLEANUP_PLAN.md) is inventory only and requires user approval before cleanup.
