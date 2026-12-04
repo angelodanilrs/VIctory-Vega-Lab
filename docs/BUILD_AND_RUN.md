@@ -47,7 +47,8 @@ The output is `target\release\victory.exe`, unless `CARGO_TARGET_DIR` points els
 ```powershell
 $env:CARGO_TARGET_DIR = "<your shared target directory>"
 & "$env:CARGO_TARGET_DIR\release\victory.exe" diagnose
-& "$env:CARGO_TARGET_DIR\release\victory.exe" run "D:\path with spaces\your_executable.exe" --execute
+$app = Read-Host "Full path to an executable you are authorized to run"
+& "$env:CARGO_TARGET_DIR\release\victory.exe" run $app --execute
 ```
 
 Run only software you are authorized to use. The runtime does not bypass authentication, DRM, anti-cheat, or other protections. Unknown graphics workloads are not inferred to be compatible.
@@ -56,7 +57,8 @@ Native behavior is the default. To explicitly request the bounded fallback in th
 
 ```powershell
 $env:VICTORY_EXPERIMENTAL_MESH_BACKEND = "compute_draw"
-& "$env:CARGO_TARGET_DIR\release\victory.exe" run "D:\authorized\your_executable.exe" --execute
+$app = Read-Host "Full path to an executable you are authorized to run"
+& "$env:CARGO_TARGET_DIR\release\victory.exe" run $app --execute
 Remove-Item Env:VICTORY_EXPERIMENTAL_MESH_BACKEND
 ```
 
