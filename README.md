@@ -36,7 +36,7 @@ The native graphics path remains the default. Experimental fallback is opt-in, m
 
 ## Project status
 
-The source tree and Windows x64 package are prepared as `v0.1.0-experimental`. They have not been pushed to GitHub or published. This repository contains the public project source and its documented test fixtures; it makes no claims about compatibility beyond those fixtures.
+The source code is published at [github.com/angelodanilrs/VIctory-Vega-Lab](https://github.com/angelodanilrs/VIctory-Vega-Lab). The Windows x64 package is prepared as `v0.1.0-experimental` but has not been published. This repository contains the public project source and its documented test fixtures; it makes no claims about compatibility beyond those fixtures.
 
 ## Implemented features
 
