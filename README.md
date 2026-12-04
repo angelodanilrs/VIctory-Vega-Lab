@@ -36,7 +36,7 @@ The native graphics path remains the default. Experimental fallback is opt-in, m
 
 ## Project status
 
-The source code is published at [github.com/angelodanilrs/VIctory-Vega-Lab](https://github.com/angelodanilrs/VIctory-Vega-Lab). The Windows x64 package is prepared as `v0.1.0-experimental` but has not been published. This repository contains the public project source and its documented test fixtures; it makes no claims about compatibility beyond those fixtures.
+The source code and the `v0.1.0-experimental` Windows x64 package are published. Download the package from the [GitHub pre-release page](https://github.com/angelodanilrs/VIctory-Vega-Lab/releases/tag/v0.1.0-experimental). This repository contains the public project source and its documented test fixtures; it makes no claims about compatibility beyond those fixtures.
 
 ## Implemented features
 
@@ -69,7 +69,7 @@ This is the tested machine, not a minimum requirement or a guarantee for other h
 
 ### Portable package
 
-The prepared package contains `bin\victory.exe`, the launcher, configuration example, documentation, notices, and corresponding public source. It does not bundle Microsoft Visual C++ runtime DLLs. Before running it, install the Microsoft Visual C++ Redistributable x64 from the [official Microsoft download](https://aka.ms/vc14/vc_redist.x64.exe). `RUN.cmd` checks for the required runtime and displays this link if it is missing. Once publication is approved, download the `v0.1.0-experimental` Windows x64 ZIP from the repository Releases page, verify its SHA-256 using the command in [QUICK_START.md](QUICK_START.md), extract it, and double-click `RUN.cmd`.
+The package contains `bin\victory.exe`, the launcher, configuration example, documentation, notices, and corresponding public source. Download the [`v0.1.0-experimental` Windows x64 ZIP](https://github.com/angelodanilrs/VIctory-Vega-Lab/releases/tag/v0.1.0-experimental), verify its SHA-256 using the command in [QUICK_START.md](QUICK_START.md), extract it, and double-click `RUN.cmd`. The package does not bundle Microsoft Visual C++ runtime DLLs. Before running it, install the Microsoft Visual C++ Redistributable x64 from the [official Microsoft download](https://aka.ms/vc14/vc_redist.x64.exe). `RUN.cmd` checks for the required runtime and displays this link if it is missing.
 
 The portable executable does not require Rust, Cargo, or the Visual Studio IDE. The Visual C++ Redistributable is a separate prerequisite. The optional experimental Compute-to-Draw path needs the DXC runtime from an installed Windows SDK; the restricted DXC binaries are not bundled. See [Build and run](docs/BUILD_AND_RUN.md).
 

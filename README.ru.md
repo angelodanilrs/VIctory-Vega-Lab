@@ -35,7 +35,7 @@ VIctory-Vega-Lab — независимая экспериментальная �
 
 ## Быстрый запуск
 
-Исходный код опубликован на [GitHub](https://github.com/angelodanilrs/VIctory-Vega-Lab). ZIP Windows x64 `v0.1.0-experimental` подготовлен, но ещё не опубликован; после публикации проверьте SHA-256 по инструкции в [QUICK_START.md](QUICK_START.md), распакуйте архив и запустите `RUN.cmd`.
+Исходный код и предварительный выпуск `v0.1.0-experimental` для Windows x64 опубликованы. Скачайте ZIP со [страницы выпуска на GitHub](https://github.com/angelodanilrs/VIctory-Vega-Lab/releases/tag/v0.1.0-experimental), проверьте SHA-256 по инструкции в [QUICK_START.md](QUICK_START.md), распакуйте архив и запустите `RUN.cmd`.
 
 Пакет не содержит DLL среды Microsoft Visual C++. Перед запуском установите Microsoft Visual C++ Redistributable x64 по [официальной ссылке Microsoft](https://aka.ms/vc14/vc_redist.x64.exe); `RUN.cmd` выведет эту ссылку, если `vcruntime140.dll` отсутствует. Для обычного запуска не нужны Rust, Cargo или среда Visual Studio. Экспериментальному fallback требуется DXC из установленного Windows SDK; файлы DXC в архив не включены. Сборка из исходников и требования описаны в [документации](docs/BUILD_AND_RUN.md).
 

@@ -3,7 +3,7 @@
 ## Run the portable Windows package
 
 1. Install the Microsoft Visual C++ Redistributable x64 from Microsoft's [official download](https://aka.ms/vc14/vc_redist.x64.exe). The package does not bundle the Visual C++ runtime DLLs.
-2. Download the Windows x64 ZIP after publication is approved.
+2. Download the [`v0.1.0-experimental` Windows x64 ZIP from GitHub Releases](https://github.com/angelodanilrs/VIctory-Vega-Lab/releases/tag/v0.1.0-experimental).
 3. Optionally compare its SHA-256 with the published `SHA256SUMS.txt`:
 
    ```powershell
@@ -16,7 +16,7 @@
 
 The normal runtime does not need Rust, Cargo, or the Visual Studio IDE; the Visual C++ Redistributable is still required. The optional experimental Vega fallback requires the DXC runtime from an installed Windows SDK. See [docs/BUILD_AND_RUN.md](docs/BUILD_AND_RUN.md).
 
-The prepared local archive has not been published. The public repository page will provide the download link only after owner approval.
+The release is a pre-release and supports only the explicitly validated repository-authored workloads. No general Mesh Shader or commercial application compatibility is claimed.
 
 ## Build from source
 

@@ -39,4 +39,4 @@ Developed and maintained by Angelo. Upstream authors and third-party notices are
 
 ## Verification
 
-The ZIP is accompanied by `SHA256SUMS.txt`. Verify the archive before extraction. It has not been published; the release and checksum remain local until publication is explicitly approved.
+The pre-release is published at https://github.com/angelodanilrs/VIctory-Vega-Lab/releases/tag/v0.1.0-experimental. The ZIP and its SHA-256 checksum are available as release assets; verify the archive before extraction.
