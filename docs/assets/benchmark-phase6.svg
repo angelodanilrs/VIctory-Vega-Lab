@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-labelledby="title desc">
+  <title id="title">4096-meshlet synthetic GPU timing comparison</title>
+  <desc id="desc">Median total GPU time: Phase 6 baseline 1016.680 microseconds; Phase 6.1 optimized test executor 197.440 microseconds.</desc>
+  <rect width="840" height="300" rx="18" fill="#11151b"/>
+  <text x="36" y="43" fill="#f5f6f8" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700">4096 meshlets · total GPU median</text>
+  <text x="36" y="70" fill="#939daa" font-family="Segoe UI,Arial,sans-serif" font-size="14">Synthetic test executor only · Vega 7 · not application FPS</text>
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="15">
+    <text x="36" y="130" fill="#d4d8de">Phase 6 baseline</text>
+    <rect x="200" y="105" width="550" height="38" rx="7" fill="#9b2632"/>
+    <text x="760" y="130" fill="#f5f6f8" font-weight="700">1,016.680 us</text>
+    <text x="36" y="200" fill="#d4d8de">Phase 6.1 optimized</text>
+    <rect x="200" y="175" width="107" height="38" rx="7" fill="#ef4b58"/>
+    <text x="318" y="200" fill="#f5f6f8" font-weight="700">197.440 us</text>
+  </g>
+  <path d="M200 238H750" stroke="#59616c" stroke-width="1"/>
+  <text x="200" y="265" fill="#929ba7" font-family="Segoe UI,Arial,sans-serif" font-size="12">0</text>
+  <text x="695" y="265" fill="#929ba7" font-family="Segoe UI,Arial,sans-serif" font-size="12">1,020 us</text>
+</svg>

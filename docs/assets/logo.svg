@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">VIctory-Vega-Lab mark</title>
+  <defs><linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5360"/><stop offset="1" stop-color="#b51e2d"/></linearGradient></defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="#11151b" stroke="#343a44" stroke-width="4"/>
+  <path d="M47 64h36l45 126 43-126h38l-65 155H113z" fill="none" stroke="url(#red)" stroke-linejoin="round" stroke-width="13"/>
+  <path d="M154 65h44v30h-44zM169 109h29v27h-29z" fill="#f2f4f7"/>
+  <circle cx="199" cy="192" r="11" fill="#ff5360"/>
+</svg>

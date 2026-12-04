@@ -1,0 +1,7 @@
+# Optional local settings. Copy this file to victory.toml beside RUN.cmd.
+# Keep application files and application data outside this project directory.
+# With no custom settings, the runtime uses its normal per-user cache/data paths.
+
+[paths]
+# game_dir = "<authorized application data directory outside this project>"
+test_titles = []

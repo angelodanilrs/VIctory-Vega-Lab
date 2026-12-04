@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="360" viewBox="0 0 1500 360" role="img" aria-labelledby="title desc">
+  <title id="title">VIctory-Vega-Lab</title>
+  <desc id="desc">Experimental Direct3D 12 compatibility research, with a red-accented compute geometry motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c0f13"/><stop offset="1" stop-color="#171b22"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff5360"/><stop offset="1" stop-color="#b51e2d"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1500" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1500" height="360" rx="24" fill="url(#grid)"/>
+  <path d="M0 316H1500" stroke="url(#red)" stroke-width="3" opacity=".8"/>
+  <g transform="translate(86 84)">
+    <rect width="184" height="184" rx="34" fill="#11151b" stroke="#343a44" stroke-width="2"/>
+    <path d="M37 50h29l26 81 26-81h29l-40 105H77z" fill="none" stroke="url(#red)" stroke-linejoin="round" stroke-width="9"/>
+    <path d="M114 51h34v23h-34zM125 85h23v21h-23z" fill="#f2f4f7" opacity=".9"/>
+    <circle cx="148" cy="145" r="8" fill="#ff5360"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="322" y="145" fill="#f5f6f8" font-size="58" font-weight="700" letter-spacing="1">VIctory-Vega-Lab</text>
+    <text x="324" y="199" fill="#c5cbd3" font-size="24" letter-spacing="2">EXPERIMENTAL DIRECT3D 12 COMPATIBILITY</text>
+    <text x="324" y="253" fill="#8993a0" font-size="19">Exact workload contracts · native by default · physical Vega validation</text>
+    <text x="324" y="300" fill="#ff6974" font-size="16" font-weight="600" letter-spacing="1.5">OPEN SOURCE RESEARCH EDITION</text>
+  </g>
+  <g transform="translate(1140 90)" fill="none" stroke="url(#red)" stroke-width="5" opacity=".8">
+    <path d="M0 30h72l32 50h64M0 128h74l30-48M104 80v80h96"/>
+    <circle cx="0" cy="30" r="7" fill="#ff5360"/><circle cx="0" cy="128" r="7" fill="#ff5360"/>
+    <circle cx="168" cy="80" r="7" fill="#ff5360"/><circle cx="200" cy="160" r="7" fill="#ff5360"/>
+    <rect x="77" y="57" width="54" height="46" rx="7" fill="#1f242d" stroke="#626b77"/>
+    <path d="M89 68v24m12-24v24m12-24v24" stroke="#ff6974" stroke-width="4"/>
+  </g>
+</svg>
