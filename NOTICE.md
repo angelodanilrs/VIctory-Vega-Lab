@@ -1,5 +1,9 @@
 # Notices
 
+## Modification notice
+
+This edition modifies the upstream VIctory source. Angelo's Vega-specific changes and maintenance are reflected in this public source tree through 2026-12-04. The modified project is distributed under GPL-3.0-or-later; see [LICENSE](LICENSE).
+
 ## Upstream source
 
 This edition is based on the open-source VIctory source tree at commit `fecc7a3`. The selected branch history identifies RAZDA4A XEN as the upstream commit author. Original upstream authorship and source copyright remain with their respective authors; this project does not claim to have created the original runtime.
